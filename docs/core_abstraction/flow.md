@@ -172,7 +172,7 @@ flowchart LR
             G[Create Label] --> H[Assign Carrier] --> I[Schedule Pickup]
         end
 
-        paymentFlow --> inventoryFlow
-        inventoryFlow --> shippingFlow
+    paymentFlow --> inventoryFlow
+    inventoryFlow --> shippingFlow
     end
 ```
